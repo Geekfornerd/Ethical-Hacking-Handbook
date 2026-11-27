@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Ethical Hacking - Penetration Testing Guide
+  structure:
+    - type: space
+      key: space-1
+      title: Ethical Hacking - Penetration Testing Guide
+      path: ethical-hacking-penetration-testing-guide
+      default: true
+      content:
+        directory: ./ethical-hacking-penetration-testing-guide
